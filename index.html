@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culturama</title>
+</head>
+<body>
+    <header>
+        <h1>Cadastro de Usuários</h1>
+    </header>
+
+    <main>
+        <section>
+            <form action="" method="get">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+                        
+                    <label for="userName">Nome de usuário:</label>
+                    <input type="text" name="userName" required><br>
+
+                    <label for="userAge">Idade:</label>
+                    <input type="number" name="userAge" min="12" max="100"><br>
+
+                    <label for="birthDate">Data de nascimento:</label>
+                    <input type="date" name="birthDate"><br>
+
+                    <label for="userEmail">E-mail:</label>
+                    <input type="email" name="userEmail" required><br>
+
+                    <label for="userPhone">Telefone:</label>
+                    <input type="tel" name="userPhone" pattern="[0-9]{11}" placeholder="DDD + numero"><br>
+
+                    <label for="userImage">Foto de perfil:</label>
+                    <input type="file" accept="image/*" name="userImage"><br>
+                </fieldset>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
