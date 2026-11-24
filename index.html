@@ -106,7 +106,26 @@
                     <label for="x">X</label><br>
 
                     <input id="linkedin" type="checkbox" name="userSocial" value="LinkedIn">
-                    <label for="linkedin">LinkedIn</label>
+                    <label for="linkedin">LinkedIn</label><br>
+
+                    <label for="musicStyle">Estilo Musical:</label>
+                    <input id="musicStyle" type="text" name="userMusicStyle" list="musicStyles"><br>
+                    <datalist id="musicStyles">
+                        <option value="Rock">
+                        <option value="Pop">
+                        <option value="Sertanejo">
+                        <option value="Funk">
+                        <option value="MPB">
+                        <option value="Eletrônica">
+                        <option value="Forró">
+                        <option value="Pagode">
+                        <option value="Samba">
+                        <option value="Trap">
+                    </datalist>
+
+                    <label for="favoritesColor">Cor Favorita:</label>
+                    <input type="color" name="userFavoritesColor" id="favoritesColor"><br>
+                    
                 </fieldset>
 
                 <button id="submitBtn" type="submit">Cadastrar</button>
