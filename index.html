@@ -153,7 +153,25 @@
                     <textarea id="opinion" name="userOpinion" rows="4" cols="50"></textarea><br>
                 </fieldset>
 
+                <fieldset>
+                    <legend>Termos de uso</legend>
+
+                    <input type="checkbox" id="Lgpd" name="userLgpd" required>
+                    <label for="userLgpd">Eu aceito participar da pesquisa</label><br>
+
+                    <input type="checkbox" id="terms" name="userTerms" required>
+                    <label for="terms">Li e concordo com os termos de uso.</label><br>
+
+                    <input type="checkbox" id="userPrivacy" name="userPrivacy" required>
+                    <label for="userPrivacy">Li e concordo com a política de privacidade.</label><br>
+
+                    <input type="checkbox" id="getResult" name="userGetResult">
+                    <label for="userGetResult">Quero receber a resposta por e-mail.</label>
+                </fieldset>
+
                 <button id="submitBtn" type="submit">Cadastrar</button>
+
+                <button id="resetBtn" type="reset">Limpar</button>
             </form>
         </section>
     </main>
