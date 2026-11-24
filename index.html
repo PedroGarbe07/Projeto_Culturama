@@ -125,7 +125,32 @@
 
                     <label for="favoritesColor">Cor Favorita:</label>
                     <input type="color" name="userFavoritesColor" id="favoritesColor"><br>
-                    
+                </fieldset>
+
+                <fieldset>
+                    <legend>Opinião</legend>
+
+                    <fieldset>
+                        <legend>Como você avalia o Culturama?</legend>
+
+                        <input type="radio" name="userSatisfaction" id="great" value="Ótimo" required>
+                        <label for="great">Ótimo</label>
+                        
+                        <input type="radio" name="userSatisfaction" id="good" value="Bom">
+                        <label for="good">Bom</label>
+                        
+                        <input type="radio" name="userSatisfaction" id="regular" value="Regular">
+                        <label for="regular">Regular</label>
+
+                        <input type="radio" name="userSatisfaction" id="bad" value="Ruim">
+                        <label for="bad">Ruim</label>
+
+                        <input type="radio" name="userSatisfaction" id="terrible" value="Péssimo">
+                        <label for="terrible">Péssimo</label>
+                    </fieldset>
+
+                    <label for="opinion">Comentários:</label><br>
+                    <textarea id="opinion" name="userOpinion" rows="4" cols="50"></textarea><br>
                 </fieldset>
 
                 <button id="submitBtn" type="submit">Cadastrar</button>
