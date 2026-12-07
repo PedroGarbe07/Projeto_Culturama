@@ -44,15 +44,13 @@
                 <fieldset>
                     <legend>Perfil</legend>
 
-                    <fieldset>
-                        <legend>Gênero</legend>
-                        <input type="radio" id="male" name="userGender" value="Masculino" required> 
-                        <label for="male">Masculino</label>
-                        <input type="radio" id="female" name="userGender" value="Feminino" required> 
-                        <label for="female">Feminino</label>
-                        <input type="radio" id="other" name="userGender" value="Outro" required> 
-                        <label for="other">Outro</label><br>
-                    </fieldset>
+                    <label for="userGender">Gênero:</label>
+                    <input type="radio" id="male" name="userGender" value="Masculino" required> 
+                    <label for="male">Masculino</label>
+                    <input type="radio" id="female" name="userGender" value="Feminino" required> 
+                    <label for="female">Feminino</label>
+                    <input type="radio" id="other" name="userGender" value="Outro" required> 
+                    <label for="other">Outro</label><br>
 
                     <label for="maritalStatus">Estado Civil:</label>
                     <select id="maritalStatus" name="userMaritalStatus">
@@ -136,24 +134,21 @@
                 <fieldset>
                     <legend>Opinião</legend>
 
-                    <fieldset>
-                        <legend>Como você avalia o Culturama?</legend>
+                    <label for="userSatisfaction">Como você avalia o Culturama?</label><br>
+                    <input type="radio" name="userSatisfaction" id="great" value="Ótimo" required>
+                    <label for="great">Ótimo</label>
+                    
+                    <input type="radio" name="userSatisfaction" id="good" value="Bom">
+                    <label for="good">Bom</label>
+                    
+                    <input type="radio" name="userSatisfaction" id="regular" value="Regular">
+                    <label for="regular">Regular</label>
 
-                        <input type="radio" name="userSatisfaction" id="great" value="Ótimo" required>
-                        <label for="great">Ótimo</label>
-                        
-                        <input type="radio" name="userSatisfaction" id="good" value="Bom">
-                        <label for="good">Bom</label>
-                        
-                        <input type="radio" name="userSatisfaction" id="regular" value="Regular">
-                        <label for="regular">Regular</label>
+                    <input type="radio" name="userSatisfaction" id="bad" value="Ruim">
+                    <label for="bad">Ruim</label>
 
-                        <input type="radio" name="userSatisfaction" id="bad" value="Ruim">
-                        <label for="bad">Ruim</label>
-
-                        <input type="radio" name="userSatisfaction" id="terrible" value="Péssimo">
-                        <label for="terrible">Péssimo</label>
-                    </fieldset>
+                    <input type="radio" name="userSatisfaction" id="terrible" value="Péssimo">
+                    <label for="terrible">Péssimo</label><br>
 
                     <label for="opinion">Comentários:</label><br>
                     <textarea id="opinion" name="userOpinion" rows="4" cols="50"></textarea><br>
