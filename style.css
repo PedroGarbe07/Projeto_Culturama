@@ -43,8 +43,35 @@ fieldset{
     padding: 20px;
 }
 
+label{
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
 legend{
     font-size:18px;
     font-weight: bold;
     padding: 0 10px;
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #cccccc;
+}
+
+textarea{
+    height: 100px;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    width: auto;
+    cursor: pointer;
+}
+
+input[type="color"]{
+    padding: 0 5px;
+    width: 40px;
 }
