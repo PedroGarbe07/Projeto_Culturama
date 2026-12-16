@@ -12,13 +12,13 @@
 </head>
 <body>
     <header>
-        <h1>Pesquisa de opinião</h1>
+        <h1 id="page-title">Pesquisa de opinião</h1>
         <img src="img/logo-culturama.png" alt="Logo do Culturama">
     </header>
 
     <main>
         <section>
-            <form action="sucesso.html" method="get">
+            <form action="sucesso.html" method="get" aria-labelledby="page-title">
                 <fieldset>
                     <legend>Dados Pessoais</legend>
                         
@@ -35,10 +35,12 @@
                     <input id="email" type="email" name="userEmail" required><br>
 
                     <label for="phone">Telefone:</label>
-                    <input id="phone" type="tel" name="userPhone" pattern="[0-9]{11}" placeholder="DDD + numero"><br>
+                    <input id="phone" type="tel" name="userPhone" pattern="[0-9]{11}" placeholder="DDD + numero" aria-describedby="phone-help">
+                    <small id="phone-help"><em>Formato: DDD + número sem espaços e sem hífens</em></small><br>
 
                     <label for="image">Foto de perfil:</label>
-                    <input id="image" type="file" accept="image/*" name="userImage"><br>
+                    <input id="image" type="file" accept="image/*" name="userImage" aria-describedby="image-help">
+                    <small id="image-help"><em>Formato: JPG, PNG ou GIF</em></small><br>
                 </fieldset>
                 
                 <fieldset>
@@ -170,9 +172,9 @@
                     <label for="userGetResult">Quero receber a resposta por e-mail.</label>
                 </fieldset>
 
-                <button id="submitBtn" type="submit">Cadastrar</button>
+                <button id="submitBtn" type="submit" aria-label="Enviar os dados de cadastro">Cadastrar</button>
 
-                <button id="resetBtn" type="reset">Limpar</button>
+                <button id="resetBtn" type="reset" aria-label="Limpar o formulário">Limpar</button>
             </form>
         </section>
     </main>

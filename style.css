@@ -77,6 +77,16 @@ input[type="color"]{
     width: 40px;
 }
 
+input[type="file"], input[type="tel"]{
+    margin-bottom: 0;
+}
+
+small{
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
 input:invalid, select:invalid, textarea:invalid{
     border-color: red;
 }
